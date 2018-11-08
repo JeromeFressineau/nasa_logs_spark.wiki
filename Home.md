@@ -14,5 +14,5 @@
   - E uma abstração de um grupo de objeto heteróclito armazenados em diference lugar 
     para poder paralelizar operação
 
-_ GroupByKey menos eficiente de reduceByKey():
+**_ GroupByKey menos eficiente de reduceByKey():**
   - Porque reduceByKey agrupa as chaves e depois reduce, para evitar mandar muito Key/Val
